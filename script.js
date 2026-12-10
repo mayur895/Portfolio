@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function() {
-    //event listener is listening yes it is listening on aws /azure/google cloud servivices
+    //event listener is listening yes it is listening on aws /azure/google cloud servivicesrffx xd f
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
