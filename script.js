@@ -1,5 +1,5 @@
 document.addEventListener('DOMContentLoaded', function() {
-    //event listener is listening yes it is listening on awse ggihigfefedfd
+    //event listener is listening yes it is listening on awse ggihigfefedfdgjugyuuhyi
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
